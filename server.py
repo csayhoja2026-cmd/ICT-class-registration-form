@@ -353,10 +353,10 @@ def create_server(
 
 
 def main() -> None:
-    password = os.environ.get("ICT_ADMIN_PASSWORD") or secrets.token_urlsafe(18)
+    password = os.environ.get("") or secrets.token_urlsafe(18)
     if "ICT_ADMIN_PASSWORD" not in os.environ:
         print("Generated staff dashboard password: " + password, flush=True)
-        print("Set ICT_ADMIN_PASSWORD in your environment to keep the same password after restart.", flush=True)
+        print("Set ICT_ADMIN_PASSWORD in your environment to keepICT_ADMIN_PASSWORD the same password after restart.", flush=True)
 
     port = int(os.environ.get("ICT_PORT", "8000"))
     server = create_server(port=port, admin_password=password)

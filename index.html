@@ -25,7 +25,7 @@
             <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> NEW STUDENT APPLICATION</p>
             <h1>Make your next move <span>digital.</span></h1>
             <p class="intro-copy">Apply to an ICT programme. Complete the required fields and our admissions team can follow up with you.</p>
-            <p class="required-note"><span aria-hidden="true">*</span> Required fields</p>
+            <p class="required-note"><span aria-hidden="true"></span> Required fields</p>
         </div>
 
         <form class="application-form" action="/applications" method="post" enctype="multipart/form-data">
@@ -34,15 +34,15 @@
                 <p class="section-intro">Use the name shown on your official documents.</p>
                 <div class="field-grid">
                     <div class="field">
-                        <label for="first-name">First name <span class="required-mark" aria-hidden="true">*</span></label>
+                        <label for="first-name">First name <span class="required-mark" aria-hidden="true"></span></label>
                         <input id="first-name" name="first_name" type="text" autocomplete="given-name" required>
                     </div>
                     <div class="field">
-                        <label for="last-name">Last name <span class="required-mark" aria-hidden="true">*</span></label>
+                        <label for="last-name">Last name <span class="required-mark" aria-hidden="true"></span></label>
                         <input id="last-name" name="last_name" type="text" autocomplete="family-name" required>
                     </div>
                     <div class="field">
-                        <label for="date-of-birth">Date of birth <span class="required-mark" aria-hidden="true">*</span></label>
+                        <label for="date-of-birth">Date of birth <span class="required-mark" aria-hidden="true"></span></label>
                         <input id="date-of-birth" name="date_of_birth" type="date" autocomplete="bday" required>
                     </div>
                     <div class="field">
@@ -57,7 +57,7 @@
                         </select>
                     </div>
                     <div class="field">
-                        <label for="nationality">Nationality <span class="required-mark" aria-hidden="true">*</span></label>
+                        <label for="nationality">Nationality <span class="required-mark" aria-hidden="true"></span></label>
                         <input id="nationality" name="nationality" type="text" autocomplete="country-name" required>
                     </div>
                     <div class="field">
@@ -72,23 +72,23 @@
                 <p class="section-intro">We will use these details about your application only.</p>
                 <div class="field-grid">
                     <div class="field">
-                        <label for="email">Email address <span class="required-mark" aria-hidden="true">*</span></label>
+                        <label for="email">Email address <span class="required-mark" aria-hidden="true"></span></label>
                         <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
                     </div>
                     <div class="field">
-                        <label for="phone">Phone number <span class="required-mark" aria-hidden="true">*</span></label>
+                        <label for="phone">Phone number <span class="required-mark" aria-hidden="true"></span></label>
                         <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Include country code" required>
                     </div>
                     <div class="field field-wide">
-                        <label for="street-address">Street address <span class="required-mark" aria-hidden="true">*</span></label>
+                        <label for="street-address">Street address <span class="required-mark" aria-hidden="true"></span></label>
                         <input id="street-address" name="street_address" type="text" autocomplete="street-address" required>
                     </div>
                     <div class="field">
-                        <label for="city">City or town <span class="required-mark" aria-hidden="true">*</span></label>
+                        <label for="city">City or town <span class="required-mark" aria-hidden="true"></span></label>
                         <input id="city" name="city" type="text" autocomplete="address-level2" required>
                     </div>
                     <div class="field">
-                        <label for="country">Country <span class="required-mark" aria-hidden="true">*</span></label>
+                        <label for="country">Country <span class="required-mark" aria-hidden="true"></span></label>
                         <input id="country" name="country" type="text" autocomplete="country-name" required>
                     </div>
                 </div>
@@ -96,15 +96,15 @@
                     <h2>Emergency contact</h2>
                     <div class="field-grid">
                         <div class="field">
-                            <label for="emergency-name">Contact's full name <span class="required-mark" aria-hidden="true">*</span></label>
+                            <label for="emergency-name">Contact's full name <span class="required-mark" aria-hidden="true"></span></label>
                             <input id="emergency-name" name="emergency_contact_name" type="text" autocomplete="off" required>
                         </div>
                         <div class="field">
-                            <label for="emergency-phone">Contact's phone number <span class="required-mark" aria-hidden="true">*</span></label>
+                            <label for="emergency-phone">Contact's phone number <span class="required-mark" aria-hidden="true"></span></label>
                             <input id="emergency-phone" name="emergency_contact_phone" type="tel" autocomplete="off" required>
                         </div>
                         <div class="field">
-                            <label for="emergency-relationship">Relationship to you <span class="required-mark" aria-hidden="true">*</span></label>
+                            <label for="emergency-relationship">Relationship to you <span class="required-mark" aria-hidden="true"></span></label>
                             <input id="emergency-relationship" name="emergency_contact_relationship" type="text" required>
                         </div>
                     </div>
@@ -116,7 +116,7 @@
                 <p class="section-intro">Tell us what you would like to study and when.</p>
                 <div class="field-grid">
                     <div class="field">
-                        <label for="programme">Programme level <span class="required-mark" aria-hidden="true">*</span></label>
+                        <label for="programme">Programme level <span class="required-mark" aria-hidden="true"></span></label>
                         <select id="programme" name="programme" required>
                             <option value="">Choose a programme</option>
                             <option value="certificate">Certificate in ICT</option>
@@ -125,7 +125,7 @@
                         </select>
                     </div>
                     <div class="field">
-                        <label for="area-of-interest">ICT area of interest <span class="required-mark" aria-hidden="true">*</span></label>
+                        <label for="area-of-interest">ICT area of interest <span class="required-mark" aria-hidden="true"></span></label>
                         <select id="area-of-interest" name="area_of_interest" required>
                             <option value="">Choose an area</option>
                             <option value="software-development">Software development</option>
@@ -138,7 +138,7 @@
                         </select>
                     </div>
                     <div class="field">
-                        <label for="study-mode">Study mode <span class="required-mark" aria-hidden="true">*</span></label>
+                        <label for="study-mode">Study mode <span class="required-mark" aria-hidden="true"></span></label>
                         <select id="study-mode" name="study_mode" required>
                             <option value="">Choose a study mode</option>
                             <option value="on-campus">On campus</option>
@@ -147,11 +147,11 @@
                         </select>
                     </div>
                     <div class="field">
-                        <label for="intake">Preferred intake <span class="required-mark" aria-hidden="true">*</span></label>
+                        <label for="intake">Preferred intake <span class="required-mark" aria-hidden="true"></span></label>
                         <input id="intake" name="preferred_intake" type="month" required>
                     </div>
                     <div class="field">
-                        <label for="schedule">Preferred class time <span class="required-mark" aria-hidden="true">*</span></label>
+                        <label for="schedule">Preferred class time <span class="required-mark" aria-hidden="true"></span></label>
                         <select id="schedule" name="preferred_schedule" required>
                             <option value="">Choose a class time</option>
                             <option value="morning">Morning</option>
@@ -161,7 +161,7 @@
                         </select>
                     </div>
                     <div class="field">
-                        <label for="education">Highest education completed <span class="required-mark" aria-hidden="true">*</span></label>
+                        <label for="education">Highest education completed <span class="required-mark" aria-hidden="true"></span></label>
                         <select id="education" name="highest_education" required>
                             <option value="">Choose a level</option>
                             <option value="secondary">Secondary school</option>
@@ -184,7 +184,7 @@
                 <p class="section-intro">There is no expectation of previous ICT experience.</p>
                 <div class="field-grid">
                     <div class="field">
-                        <label for="experience-level">Your ICT experience <span class="required-mark" aria-hidden="true">*</span></label>
+                        <label for="experience-level">Your ICT experience <span class="required-mark" aria-hidden="true"></span></label>
                         <select id="experience-level" name="experience_level" required>
                             <option value="">Choose an option</option>
                             <option value="none">New to ICT</option>
@@ -194,7 +194,7 @@
                         </select>
                     </div>
                     <div class="field">
-                        <label for="device">Device available for study <span class="required-mark" aria-hidden="true">*</span></label>
+                        <label for="device">Device available for study <span class="required-mark" aria-hidden="true"></span></label>
                         <select id="device" name="study_device" required>
                             <option value="">Choose a device</option>
                             <option value="laptop">Laptop or desktop</option>
@@ -204,7 +204,7 @@
                         </select>
                     </div>
                     <div class="field field-wide">
-                        <label for="motivation">Why do you want to study ICT? <span class="required-mark" aria-hidden="true">*</span></label>
+                        <label for="motivation">Why do you want to study ICT? <span class="required-mark" aria-hidden="true"></span></label>
                         <textarea id="motivation" name="motivation" rows="4" placeholder="Tell us about your interests and what you hope to do after the course." required></textarea>
                     </div>
                     <div class="field field-wide">
@@ -229,22 +229,22 @@
                 <p class="declaration-copy">By submitting this application, I confirm that the information provided is accurate and consent to being contacted about my application.</p>
                 <label class="check-row" for="declaration">
                     <input id="declaration" name="declaration" type="checkbox" value="confirmed" required>
-                    <span>I have read and agree to this declaration. <span class="required-mark" aria-hidden="true">*</span></span>
+                    <span>I have read and agree to this declaration. <span class="required-mark" aria-hidden="true"></span></span>
                 </label>
                 <div class="field-grid signature-fields">
                     <div class="field">
-                        <label for="signature">Applicant's full name <span class="required-mark" aria-hidden="true">*</span></label>
+                        <label for="signature">Applicant's full name <span class="required-mark" aria-hidden="true"></span></label>
                         <input id="signature" name="applicant_signature" type="text" autocomplete="name" required>
                     </div>
                     <div class="field">
-                        <label for="submitted-date">Date <span class="required-mark" aria-hidden="true">*</span></label>
+                        <label for="submitted-date">Date <span class="required-mark" aria-hidden="true"></span></label>
                         <input id="submitted-date" name="application_date" type="date" required>
                     </div>
                 </div>
             </fieldset>
 
             <div class="form-actions">
-                <p>Fields marked <span class="required-mark" aria-hidden="true">*</span> are required.</p>
+                <p>Fields marked <span class="required-mark" aria-hidden="true"></span> are required.</p>
                 <button class="submit-button" type="submit">Submit application <span aria-hidden="true">&rarr;</span></button>
             </div>
         </form>
@@ -252,4 +252,4 @@
     </main>
 </body>
 </html>
-</html>
+
