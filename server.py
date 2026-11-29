@@ -358,9 +358,10 @@ def main() -> None:
         print("Generated staff dashboard password: " + password, flush=True)
         print("Set ICT_ADMIN_PASSWORD in your environment to keep the same password after restart.", flush=True)
 
-    port = int(os.environ.get("ICT_PORT", "8000"))
-    server = create_server(port=port, admin_password=password)
-    print(f"ICT applications: http://127.0.0.1:{port}", flush=True)
+    port = int(os.environ.get("PORT", os.environ.get("ICT_PORT", "8000")))
+server = create_server(host="0.0.0.0", port=port, admin_password=password)
+
+ print(f"ICT applications: http://127.0.0.1:{port}", flush=True)
     print(f"Staff dashboard:  http://127.0.0.1:{port}/admin", flush=True)
     print(f"Database:         {DATABASE_PATH}", flush=True)
     try:
